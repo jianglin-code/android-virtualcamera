@@ -21,4 +21,3 @@ https://wiki.t-firefly.com/zh_CN/ROC-RK3588S-PC/android_compile_android12.0_firm
 3、root授权，可对单个APP进行授权
 
 4、虚拟摄像头，实现扫码，人脸识别等功能
-
